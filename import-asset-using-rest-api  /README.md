@@ -55,27 +55,6 @@ Example:
 }
 ```
 
-## Screenshots
-
-### 1. REST API Explorer Configuration
-Screenshot showing:
-- REST API Explorer
-- Table API selection
-- POST method
-- Target table
-
-### 2. JSON Request Body
-
-Screenshot showing the manually entered asset details in JSON format.
-
-### 3. API Execution Response
-
-Screenshot showing the response after executing the POST request.
-
-### 4. Created Asset Record
-
-Screenshot showing the newly created asset in the `alm_hardware` table.
-
 ## Key Learning
 
 - Learned how to use the built-in ServiceNow REST API Explorer.
