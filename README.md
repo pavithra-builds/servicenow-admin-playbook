@@ -13,3 +13,20 @@ Hands-on ServiceNow administration: 12 tasks, explained step by step.
 10. Notifications Triggered from Workflows
 11. Spreadsheet Validation and Import Preparation
 12. Data Import and Transform Maps
+
+---
+
+## 1. User Import
+
+**Goal:** Load multiple users into ServiceNow from a spreadsheet.
+
+**Steps:**
+1. Prepared the Excel file with user details.
+2. Loaded the file using System Import Sets > Load Data.
+3. Created a transform map to the User table (sys_user).
+4. Mapped the fields and set a coalesce field to avoid duplicates.
+5. Ran the transform and checked the user records.
+
+**Screenshots:**
+
+**Result:** Users were created in ServiceNow with the correct details.
