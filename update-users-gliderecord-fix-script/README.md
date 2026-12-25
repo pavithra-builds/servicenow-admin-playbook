@@ -1,10 +1,10 @@
-##Task 02: Fetch and Update User Records Using GlideRecord
+## Task 02: Fetch and Update User Records Using GlideRecord
 
-Objective
+# Objective
 
 To retrieve two user records and update their email addresses using GlideRecord in ServiceNow Fix Scripts.
 
-Tools & Technologies
+# Tools & Technologies
 
 ServiceNow
 
@@ -16,9 +16,9 @@ JavaScript
 
 User Table (sys_user)
 
-Steps Performed
+# Steps Performed
 
-Part 1: Fetch User Records
+# Part 1: Fetch User Records
 
 Created a GlideRecord object for the User table (sys_user).
 
@@ -32,7 +32,7 @@ Used getValue() to retrieve usernames and existing email addresses.
 
 Displayed the retrieved information using gs.print().
 
-Part 2: Update User Records
+# Part 2: Update User Records
 
 Retrieved the two user records using GlideRecord.
 
@@ -46,7 +46,7 @@ Used a counter variable to track the updated records.
 
 Displayed the final update count using gs.print().
 
-Key Learning
+# Key Learning
 
 Learned to retrieve records using GlideRecord.
 
@@ -62,6 +62,6 @@ Used conditional statements to update specific records.
 
 Verified execution using gs.print().
 
-Result
+# Result
 
 Successfully practiced retrieving two user records and updating their email addresses using GlideRecord in a ServiceNow Fix Script.
