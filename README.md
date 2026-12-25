@@ -28,5 +28,6 @@ Hands-on ServiceNow administration: 12 tasks, explained step by step.
 5. Ran the transform and checked the user records.
 
 **Screenshot:**
+
 <img width="578" height="302" alt="image" src="https://github.com/user-attachments/assets/35905ec7-b71e-4166-8a53-f0958a319501" />
 
