@@ -55,6 +55,10 @@ Example:
 }
 ```
 
+## Screenshots
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e36e855b-ba2c-44ab-a9c1-018f5b41b137" />
+
+
 ## Key Learning
 
 - Learned how to use the built-in ServiceNow REST API Explorer.
