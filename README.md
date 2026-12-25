@@ -1,2 +1,2 @@
-# servicenow-admin-playbook
-12 ServiceNow admin tasks I work with, from user import to Flow Designer
+# ServiceNow Admin Playbook
+Hands-on ServiceNow administration: 12 tasks, explained step by step.
