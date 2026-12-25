@@ -1,18 +1,18 @@
 # ServiceNow Admin Playbook
 Hands-on ServiceNow administration: 12 tasks, explained step by step.
 ## Contents
-1. User Import
-2. Bulk User Update
-3. Asset Import
-4. Bulk Asset Update
-5. Catalog Item with Variables and Workflow
-6. UI Policies and Actions (Front End)
-7. UI Policies and Actions (Back End)
-8. Flow Designer Automation
-9. Notifications Triggered by Business Rules
-10. Notifications Triggered from Workflows
-11. Spreadsheet Validation and Import Preparation
-12. Data Import and Transform Maps
+1. [User Import](#1-user-import)
+2. [Bulk User Update](#2-bulk-user-update)
+3. [Asset Import](#3-asset-import)
+4. [Bulk Asset Update](#4-bulk-asset-update)
+5. [Catalog Item with Variables and Workflow](#5-catalog-item-with-variables-and-workflow)
+6. [UI Policies and Actions (Front End)](#6-ui-policies-and-actions-front-end)
+7. [UI Policies and Actions (Back End)](#7-ui-policies-and-actions-back-end)
+8. [Flow Designer Automation](#8-flow-designer-automation)
+9. [Notifications Triggered by Business Rules](#9-notifications-triggered-by-business-rules)
+10. [Notifications Triggered from Workflows](#10-notifications-triggered-from-workflows)
+11. [Spreadsheet Validation and Import Preparation](#11-spreadsheet-validation-and-import-preparation)
+12. [Data Import and Transform Maps](#12-data-import-and-transform-maps)
 
 ---
 
@@ -27,6 +27,3 @@ Hands-on ServiceNow administration: 12 tasks, explained step by step.
 4. Mapped the fields and set a coalesce field to avoid duplicates.
 5. Ran the transform and checked the user records.
 
-**Screenshots:**
-
-**Result:** Users were created in ServiceNow with the correct details.
